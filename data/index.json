@@ -18,6 +18,12 @@
       "date": "2026-11-20",
       "demo": false,
       "path": "data/weekly/2026-W47.json"
+    },
+    {
+      "id": "rw-public:2026-W51",
+      "date": "2026-12-18",
+      "demo": false,
+      "path": "data/weekly/2026-W51.json"
     }
   ]
 }
