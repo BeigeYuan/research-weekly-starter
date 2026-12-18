@@ -1,0 +1,157 @@
+{
+  "id": "rw-public:2026-W51",
+  "week": "2026-W51",
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-20",
+  "date": "2026-12-18",
+  "demo": false,
+  "reviewStatus": "draft",
+  "showOnHome": true,
+  "title": "Research Weekly 第51周｜权威、关系与秩序的延续",
+  "summary": "四项精选研究与游戏研究待核线索；关注宗教权威、亡者关系、交换叙事与基础设施政治。",
+  "body": "# 第51周综合周报（截至12月18日）\n\n本期四项精选成果分别从宗教组织、家庭物质实践、历史叙事及公共基础设施讨论关系如何得到维系。游戏研究保留待核线索，不凑数。\n\n## 比较问题\n\n法国军队中的宗教权威并不完全来自正式任命，南安第斯饮食实践则涉及祖先与家户关系。两者提示我们分别考察规范赋予的职责与实践中的关系，但并非同一种神圣权威。中世纪贸易叙事进一步提示：材料中对关系的描述不等于关系本身。南加州再生水研究则把问题转向制度延续：新的技术与付出可以服务于既有秩序，而非必然改变它。\n\n## 证据边界\n\n前三项基于出版社摘要，Randle一项核查了开放全文重点段落。游戏索引线索尚未确认出版社原文，未进入精选列表。不能将考古材料、制度民族志与历史文本视为同等证据，也不能把比较问题当作已证实的普遍机制。\n\n## 来源覆盖\n\n检索涉及 Cambridge Core、Wiley AnthroSource、Scilit、Nature及日本国立民族学博物馆页面，并进行了日文关键词搜索。主要有效成果为英语出版物；中文、法文与日文期刊未系统覆盖。未覆盖周末、未穷尽出版物及播客。本期为待人工审核的正式周报。",
+  "entries": [
+    {
+      "id": "rw-public:2026-W51:toualbia",
+      "title": "法国军队如何塑造穆斯林宗教权威",
+      "date": "2026-12-16",
+      "tags": [
+        "宗教研究",
+        "案例",
+        "新作",
+        "理论"
+      ],
+      "detail": "值得比较宗教专家的资格、实际权威与组织赋予的职责之间的差异。 研究显示宗教权威并非仅由任命产生，而在宗教教育、制度承认与军队日常实践中逐渐形成。",
+      "references": [
+        {
+          "title": "Mohammed Toualbia, Religious governance in uniform: regulating and reshaping Muslim religious authority in the French Armed Forces. Politics and Religion",
+          "url": "https://www.cambridge.org/core/journals/politics-and-religion/firstview",
+          "sourceType": "在线研究论文（出版社摘要）",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "evaluation": {
+        "contribution": "研究显示宗教权威并非仅由任命产生，而在宗教教育、制度承认与军队日常实践中逐渐形成。",
+        "evidence": "2020—2026年参与观察、访谈及法律行政文献。",
+        "limitations": "军队制度内的权威不能直接等同于神明辖域；尚未核查访谈样本和具体制度变化。",
+        "basis": "出版社摘要"
+      }
+    },
+    {
+      "id": "rw-public:2026-W51:andes",
+      "title": "南安第斯村落中生者与死者的饮食关系",
+      "date": "2026-12-14",
+      "tags": [
+        "宗教研究",
+        "案例",
+        "新作",
+        "理论"
+      ],
+      "detail": "可比较家宅空间中生者与亡者的关系，但不应预设祖先拥有辖域神职权。 作者将共同饮食与祖先关系、家户自主性和村落归属联系起来。",
+      "references": [
+        {
+          "title": "Agustina Vázquez Fiorani, Feeding the Dead and Fuelling Villager Lifestyles: A Case from the Southern Andes (Argentina 200–850 ce). Cambridge Archaeological Journal",
+          "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/firstview",
+          "sourceType": "在线研究论文（出版社摘要）",
+          "publishedAt": "2026-12-14"
+        }
+      ],
+      "evaluation": {
+        "contribution": "作者将共同饮食与祖先关系、家户自主性和村落归属联系起来。",
+        "evidence": "九个居住单位的陶器、墓葬、生物分子与微植物资料。",
+        "limitations": "饮食实践的相似性不足以单独证明社会平等，须核查具体推论。",
+        "basis": "出版社摘要"
+      }
+    },
+    {
+      "id": "rw-public:2026-W51:evans",
+      "title": "中世纪无言贸易记述中的社会距离",
+      "date": "2026-12-15",
+      "tags": [
+        "历史研究",
+        "案例",
+        "新作",
+        "理论"
+      ],
+      "detail": "值得借鉴的是把历史文本中的行动分类视为需要解释的对象，而非直接作为社会事实。 作者将所谓无言贸易记述重新理解为有关社会距离与交换伦理的论述。",
+      "references": [
+        {
+          "title": "Nick Evans, Socially Distanced Trade from the Atlantic to the Urals: Medieval Myths of Barter? Transactions of the Royal Historical Society",
+          "url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/open-access",
+          "sourceType": "在线研究论文（出版社摘要）",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "evaluation": {
+        "contribution": "作者将所谓无言贸易记述重新理解为有关社会距离与交换伦理的论述。",
+        "evidence": "九至十四世纪阿拉伯地理文献与东斯拉夫文献的比较。",
+        "limitations": "叙事的相似性不等于贸易实践相同；尚未核查文本传承与实际交换的对应关系。",
+        "basis": "出版社摘要"
+      }
+    },
+    {
+      "id": "rw-public:2026-W51:randle",
+      "title": "污水再利用与维持现有秩序的牺牲政治",
+      "date": "2026-12-15",
+      "tags": [
+        "人类学研究",
+        "案例",
+        "新作",
+        "理论"
+      ],
+      "detail": "对牺牲政治理论的具体推进在于辨识预防危机的时间性，以及变革话语中的延续性。 作者指出南加州水务部门以接受再生水为集体付出的代价，承诺维持既有供水与消费方式；技术革新未必意味着制度转型。",
+      "references": [
+        {
+          "title": "Sayd Randle, Antediluvian Sacropolitics: Wastewater Recycling and Refusing Rupture. American Anthropologist",
+          "url": "https://doi.org/10.1111/aman.70145",
+          "sourceType": "在线研究论文（开放全文重点段落）",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "evaluation": {
+        "contribution": "作者指出南加州水务部门以接受再生水为集体付出的代价，承诺维持既有供水与消费方式；技术革新未必意味着制度转型。",
+        "evidence": "2010年代水务管理者及顾问的访谈、公共参观活动观察，并与两部气候小说对读。",
+        "limitations": "主要呈现管理者视角，家庭用水不平等并非本文完整调查对象；小说不是未来实证。",
+        "basis": "开放全文重点段落"
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "rw-public:2026-W51:topic:religion",
+      "title": "宗教研究｜第51周专题报告",
+      "tags": [
+        "宗教研究",
+        "专题分析"
+      ],
+      "body": "# 宗教研究｜2026年12月14—18日\n\n本周两项研究分别处理制度内宗教专家的权威与家户中亡者关系。前者提示任命与实际权威必须分开考察；后者提示物质实践可以维系跨越生死的关系。二者不能被合并为同一种宗教管辖制度。日本国立民族学博物馆12月15日更新了石原和关于近世近代民间宗教者的2020—2023年项目页面（https://www.minpaku.ac.jp/post-project/12769），但网页更新并非新研究发表，故不列入本周新作。\n\n## 法国军队如何塑造穆斯林宗教权威\n\nMohammed Toualbia, Religious governance in uniform: regulating and reshaping Muslim religious authority in the French Armed Forces. Politics and Religion，2026-12-16。\n来源：https://www.cambridge.org/core/journals/politics-and-religion/firstview。\n核查层级：出版社摘要。\n\n作者论点：研究显示宗教权威并非仅由任命产生，而在宗教教育、制度承认与军队日常实践中逐渐形成。\n\n证据：2020—2026年参与观察、访谈及法律行政文献。\n\n局限：军队制度内的权威不能直接等同于神明辖域；尚未核查访谈样本和具体制度变化。\n\n编辑评价：值得比较宗教专家的资格、实际权威与组织赋予的职责之间的差异。\n\n## 南安第斯村落中生者与死者的饮食关系\n\nAgustina Vázquez Fiorani, Feeding the Dead and Fuelling Villager Lifestyles: A Case from the Southern Andes (Argentina 200–850 ce). Cambridge Archaeological Journal，2026-12-14。\n来源：https://www.cambridge.org/core/journals/cambridge-archaeological-journal/firstview。\n核查层级：出版社摘要。\n\n作者论点：作者将共同饮食与祖先关系、家户自主性和村落归属联系起来。\n\n证据：九个居住单位的陶器、墓葬、生物分子与微植物资料。\n\n局限：饮食实践的相似性不足以单独证明社会平等，须核查具体推论。\n\n编辑评价：可比较家宅空间中生者与亡者的关系，但不应预设祖先拥有辖域神职权。\n\n检索限于截至周五可获得的资料，未穷尽各语种出版渠道。"
+    },
+    {
+      "id": "rw-public:2026-W51:topic:history",
+      "title": "历史研究｜第51周专题报告",
+      "tags": [
+        "历史研究",
+        "专题分析"
+      ],
+      "body": "# 历史研究｜2026年12月14—18日\n\n本周重点是历史文献如何描述社会距离。若把地理作者关于异地交易的叙事直接视作制度实录，便可能忽略作者自身的交换伦理与知识分类。该问题也适用于地方志和宗教文书：须辨明记载的文类、目的与实际行动之间的关系。\n\n## 中世纪无言贸易记述中的社会距离\n\nNick Evans, Socially Distanced Trade from the Atlantic to the Urals: Medieval Myths of Barter? Transactions of the Royal Historical Society，2026-12-15。\n来源：https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/open-access。\n核查层级：出版社摘要。\n\n作者论点：作者将所谓无言贸易记述重新理解为有关社会距离与交换伦理的论述。\n\n证据：九至十四世纪阿拉伯地理文献与东斯拉夫文献的比较。\n\n局限：叙事的相似性不等于贸易实践相同；尚未核查文本传承与实际交换的对应关系。\n\n编辑评价：值得借鉴的是把历史文本中的行动分类视为需要解释的对象，而非直接作为社会事实。\n\n检索限于截至周五可获得的资料，未穷尽各语种出版渠道。"
+    },
+    {
+      "id": "rw-public:2026-W51:topic:anthropology",
+      "title": "人类学研究｜第51周专题报告",
+      "tags": [
+        "人类学研究",
+        "专题分析"
+      ],
+      "body": "# 人类学研究｜2026年12月14—18日\n\n本周重点是变革与延续的关系。Randle的研究让我们看到，技术改变可以成为维持既有社会安排的手段。研究者应区分机构承诺、实际基础设施运行与居民承担的代价。将牺牲用作政治分析概念时，也不宜直接等同于宗教祭献。\n\n## 污水再利用与维持现有秩序的牺牲政治\n\nSayd Randle, Antediluvian Sacropolitics: Wastewater Recycling and Refusing Rupture. American Anthropologist，2026-12-15。\n来源：https://doi.org/10.1111/aman.70145。\n核查层级：开放全文重点段落。\n\n作者论点：作者指出南加州水务部门以接受再生水为集体付出的代价，承诺维持既有供水与消费方式；技术革新未必意味着制度转型。\n\n证据：2010年代水务管理者及顾问的访谈、公共参观活动观察，并与两部气候小说对读。\n\n局限：主要呈现管理者视角，家庭用水不平等并非本文完整调查对象；小说不是未来实证。\n\n编辑评价：对牺牲政治理论的具体推进在于辨识预防危机的时间性，以及变革话语中的延续性。\n\n检索限于截至周五可获得的资料，未穷尽各语种出版渠道。"
+    },
+    {
+      "id": "rw-public:2026-W51:topic:games",
+      "title": "游戏研究｜第51周专题报告",
+      "tags": [
+        "游戏研究",
+        "专题分析"
+      ],
+      "body": "# 游戏研究｜2026年12月14—18日\n\n本周未发现达到精选条目核查标准的成果。Games and Culture 的索引摘要提供一项有价值的候选研究，详见下文；由于出版社原文无法核实，不把它当作已验证的新作。另检索到12月17日 npj Heritage Science 的大运河VR严肃游戏研究（https://www.nature.com/articles/s40494-026-03189-w），但现有摘要不足以判断游戏机制和文化表达的实证贡献，暂不推荐。\n\n## Planetfall 的实体副文本与游戏程序之间的政治张力\n\nMorten Feldtfos Thomsen, “The Stellar Patrol Wants You!”: Paratextual Satire and Procedural Imperialism in Planetfall (1983). Games and Culture，2026-12-15。\n来源：https://www.scilit.com/sources/019f25debe6570ddb1336a7551893e9f。\n核查层级：第三方学术索引摘要。\n\n作者论点：作者认为游戏程序与实体副文本传达的帝国主义立场并不一致，后者具有讽刺功能。\n\n证据：据索引摘要，研究结合游戏程序、实体副文本与1980年代初政治背景。\n\n局限：出版社原文与DOI未成功核对，不能确认玩家实际接受效果；仅作为待核线索，不列入精选条目。\n\n编辑评价：提示游戏史研究应保存包装及附带文本，而不只分析软件。\n\n检索限于截至周五可获得的资料，未穷尽各语种出版渠道。"
+    }
+  ]
+}
